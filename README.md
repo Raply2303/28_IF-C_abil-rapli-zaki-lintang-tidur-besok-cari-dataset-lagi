@@ -26,7 +26,7 @@ Poin utama proyek:
 | No | Nama | NIM | Kontribusi |
 |---|---|---|---|
 | 1 | Muhammad Rafli Wibowo | 123240094 | Modelling, Hyperparameter Tuning, Deployment |
-| 2 | Muhammad Aqbil Wildan Qinthara | 123240045 | EDA, Evaluasi, Penyusunan README |
+| 2 | Muhammad Aqbil Wildan Qinthara | 123240045 | EDA, Evaluasi|
 | 3 | Muhammad Zaky Assyakuri | 123240222 | Business Understanding, Konklusi, Feature Selection |
 | 4 | Lintang Cahaya Eka Putra | 123240245 | Data Gathering, Cleaning dan Preprocessing, Split Data |
 
